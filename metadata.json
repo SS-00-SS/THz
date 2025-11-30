@@ -1,0 +1,5 @@
+{
+  "name": "THz-Scope Explorer",
+  "description": "An interactive, educational visualization of a Terahertz Time-Domain Spectroscopy (THz-TDS) system. Features dynamic schematic animations and AI-powered explanations of optical components.",
+  "requestFramePermissions": []
+}
